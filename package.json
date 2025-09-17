@@ -1,0 +1,26 @@
+{
+  "name": "anime-watchers",
+  "version": "1.0.0",
+  "description": "Site inspirado no MyAnimeList para gerenciar catálogo pessoal de animes",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "anime",
+    "catalog",
+    "react",
+    "nodejs",
+    "supabase"
+  ],
+  "author": "Gabriel",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
